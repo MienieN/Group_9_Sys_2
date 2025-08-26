@@ -1,6 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="RunManager">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dc1d5678-b5fb-4f6f-afc4-26c8c2c1c397" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/test/YourClassTest.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="31lh111YNC6pXLBT9TKO62hcJQ0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Yeet.executor": "Run",
+    "JUnit.FileControllerTest.executor": "Run",
+    "JUnit.FileControllerTest.testCheckMainMethod.executor": "Run",
+    "JUnit.FileControllerTest.testCreateFolders.executor": "Run",
+    "JUnit.FileControllerTest.testCreateJavaFiles.executor": "Run",
+    "JUnit.FileControllerTest.testCreateProject.executor": "Run",
+    "JUnit.FileControllerTest.testCreateTxtFiles.executor": "Run",
+    "JUnit.FileControllerTest.testDeleteFiles.executor": "Run",
+    "JUnit.FileControllerTest.testDeleteFolders.executor": "Run",
+    "JUnit.FileControllerTest.testMoveFiles.executor": "Run",
+    "JUnit.FileControllerTest.testNameFiles.executor": "Run",
+    "JUnit.FileControllerTest.testNameFilesAndFolders.executor": "Run",
+    "JUnit.FileControllerTest.testNameFolders.executor": "Run",
+    "JUnit.FileControllerTest.testOpenJavaFiles.executor": "Run",
+    "JUnit.FileControllerTest.testOpenTxtFiles.executor": "Run",
+    "JUnit.FileControllerTest.testRenameFiles.executor": "Run",
+    "JUnit.FileControllerTest.testRenameFilesAndFolders.executor": "Run",
+    "JUnit.FileControllerTest.testRenameFolders.executor": "Run",
+    "JUnit.FileControllerTest.testSaveJavaFiles.executor": "Run",
+    "JUnit.FileControllerTest.testSaveTxtFiles.executor": "Run",
+    "JUnit.FileControllerTest.testStaticFileReading.executor": "Run",
+    "JUnit.FileControllerTest.testStaticFileWriting.executor": "Run",
+    "JUnit.FileControllerTest.testWorkspaceOperations.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "JM__Testning",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Yeet">
     <configuration name="Yeet" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="main.java.zenit.ui.TestUI" />
       <module name="zenit" />
@@ -9,5 +82,151 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="FileControllerTest.testDeleteFolders" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zenit" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
+      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
+      <option name="METHOD_NAME" value="testDeleteFolders" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FileControllerTest.testNameFiles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zenit" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
+      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
+      <option name="METHOD_NAME" value="testNameFiles" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FileControllerTest.testNameFolders" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zenit" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
+      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
+      <option name="METHOD_NAME" value="testNameFolders" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FileControllerTest.testRenameFiles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zenit" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
+      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
+      <option name="METHOD_NAME" value="testRenameFiles" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FileControllerTest.testRenameFolders" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zenit" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
+      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
+      <option name="METHOD_NAME" value="testRenameFolders" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.FileControllerTest.testRenameFiles" />
+        <item itemvalue="JUnit.FileControllerTest.testNameFiles" />
+        <item itemvalue="JUnit.FileControllerTest.testDeleteFolders" />
+        <item itemvalue="JUnit.FileControllerTest.testNameFolders" />
+        <item itemvalue="JUnit.FileControllerTest.testRenameFolders" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.23892.409" />
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-IU-252.23892.409" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dc1d5678-b5fb-4f6f-afc4-26c8c2c1c397" name="Changes" comment="" />
+      <created>1756104348890</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756104348890</updated>
+      <workItem from="1756104350643" duration="9996000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
+          <line>86</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
+          <line>213</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
+          <line>271</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
+          <line>263</line>
+          <properties class="main.java.zenit.filesystem.test.FileControllerTest" method="testRenameFolders">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

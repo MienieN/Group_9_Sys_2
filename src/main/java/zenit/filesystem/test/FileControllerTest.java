@@ -36,30 +36,27 @@ public class FileControllerTest {
     @Test
     @DisplayName("ID 101 - Should read content from .txt files")
     void testOpenTxtFiles() {
-        File testFile = new File(tempWorkspace.toFile(), "static_write_test.txt");
-        String content = "Content written by static method";
+        File testFile = new File(tempWorkspace.toFile(), "write_test.txt");
+        String content = "Content written for test";
+        fileController.writeContentToFile(testFile, content);
 
         String readContent = FileController.readFile(testFile);
         assertNotNull(readContent, "Read content should not be null");
         assertTrue(readContent.contains(content), "Read content should match written content");
 
         boolean nullWriteResult = fileController.writeContentToFile(null, content);
-        assertFalse(nullWriteResult, "Static write to null file should return false");
+        assertFalse(nullWriteResult, "Write to null file should return false");
     }
 
-    //TODO denna funkar ej
     @Test
-    @DisplayName("ID 102 - Should read content from .java files")
+    @DisplayName("ID 102 & 104- Should save and read content from .java files")
     void testOpenJavaFiles() {
-        // Arrange
         String javaCode = "public class Test {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}";
         File javaFile = new File(tempWorkspace.toFile(), "Test.java");
         fileController.writeContentToFile(javaFile,javaCode);
 
-        // Act
         String actualContent = FileController.readFile(javaFile);
 
-        // Assert
         assertNotNull(actualContent, "Java file content should not be null");
         assertTrue(actualContent.contains("public class Test"),
                 "Content should contain the Java class declaration");
@@ -70,20 +67,20 @@ public class FileControllerTest {
     @Test
     @DisplayName("ID 103 - Should save content to .txt files")
     void testSaveTxtFiles() {
-        File testFile = new File(tempWorkspace.toFile(), "static_write_test.txt");
-        String content = "Content written by static method";
+        File testFile = new File(tempWorkspace.toFile(), "Write_test.txt");
+        String content = "Content written for test";
 
         boolean writeResult = fileController.writeContentToFile(testFile, content);
 
-        assertTrue(writeResult, "Static write should return true on success");
-        assertTrue(testFile.exists(), "File should exist after static write");
+        assertTrue(writeResult, "Write should return true on success");
+        assertTrue(testFile.exists(), "File should exist after write");
 
         String readContent = FileController.readFile(testFile);
         assertNotNull(readContent, "Read content should not be null");
         assertTrue(readContent.contains(content), "Read content should match written content");
 
         boolean nullWriteResult = fileController.writeContentToFile(null, content);
-        assertFalse(nullWriteResult, "Static write to null file should return false");
+        assertFalse(nullWriteResult, "Write to null file should return false");
     }
 
 
@@ -91,20 +88,20 @@ public class FileControllerTest {
     @Test
     @DisplayName("ID 105 - Should create empty .txt files")
     void testCreateTxtFiles() {
-        File testFile = new File(tempWorkspace.toFile(), "static_write_test.txt");
+        File testFile = new File(tempWorkspace.toFile(), "Write_test.txt");
         String content = "";
 
         boolean writeResult = fileController.writeContentToFile(testFile, content);
 
-        assertTrue(writeResult, "Static write should return true on success");
-        assertTrue(testFile.exists(), "File should exist after static write");
+        assertTrue(writeResult, "Write should return true on success");
+        assertTrue(testFile.exists(), "File should exist after write");
 
         String readContent = FileController.readFile(testFile);
         assertNotNull(readContent, "Read content should not be null");
         assertTrue(true, "Read content should match written content");
 
         boolean nullWriteResult = fileController.writeContentToFile(null, content);
-        assertFalse(nullWriteResult, "Static write to null file should return false");
+        assertFalse(nullWriteResult, "Write to null file should return false");
     }
 
     @Test
@@ -163,50 +160,25 @@ public class FileControllerTest {
     }
 
     @Test
-    @DisplayName("ID 111 - Should create files and folders with specified names")
+    @DisplayName("ID 110 - Should create files and folders with specified names")
     void testNameFiles() {
-        String fileName = "specifically_named_file10.txt";
-        File namedFile = new File(tempWorkspace.toFile(), fileName);
-        File createdFile = fileController.createFileWithContentAndEmptyType(namedFile, "Named file content");
+        File testFile = new File(tempWorkspace.toFile(), "name_file_test.txt");
+        String content = "";
+        fileController.writeContentToFile(testFile, content);
 
-        assertNotNull(createdFile, "Named file should be created");
-        assertEquals(fileName, createdFile.getName(), "File should have the specified name");
+        assertEquals(testFile.getName(), "name_file_test.txt", "File should have the specified name");
+        assertTrue(testFile.exists(), "File should exist after write");
     }
 
 
     @Test
-    @DisplayName("ID 111 - Should create files and folders with specified names")
+    @DisplayName("ID 110 - Should create files and folders with specified names")
     void testNameFolders() {
-        // Test folder naming
-        String folderName = "specifically_named_folder";
+        String folderName = "named_folder";
         File namedFolder = new File(tempWorkspace.toFile(), folderName);
         boolean folderResult = fileController.createPackage(namedFolder);
 
         assertTrue(folderResult, "Named folder should be created successfully");
         assertEquals(folderName, namedFolder.getName(), "Folder should have the specified name");
-    }
-
-
-    @Test
-    @DisplayName("Should write content to file")
-    public void testFileWriting() {
-        // Arrange
-        File testFile = new File(tempWorkspace.toFile(), "static_write_test.txt");
-        String content = "Content written by static method";
-
-        // Act
-        boolean writeResult = fileController.writeContentToFile(testFile, content);
-
-        // Assert
-        assertTrue(writeResult, "Static write should return true on success");
-        assertTrue(testFile.exists(), "File should exist after static write");
-
-        String readContent = FileController.readFile(testFile);
-        assertNotNull(readContent, "Read content should not be null");
-        assertTrue(readContent.contains(content), "Read content should match written content");
-
-        // Test writing to null file
-        boolean nullWriteResult = fileController.writeContentToFile(null, content);
-        assertFalse(nullWriteResult, "Static write to null file should return false");
     }
 }

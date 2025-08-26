@@ -71,7 +71,7 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="JUnit.FileControllerTest.testNameFolders">
+  <component name="RunManager" selected="JUnit.FileControllerTest">
     <configuration name="Yeet" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="main.java.zenit.ui.TestUI" />
       <module name="zenit" />
@@ -95,6 +95,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="FileControllerTest.testNameFiles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zenit" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
+      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
+      <option name="METHOD_NAME" value="testNameFiles" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="FileControllerTest.testNameFolders" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="zenit" />
       <extension name="coverage">
@@ -111,7 +127,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="FileControllerTest.testOpenJavaFiles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="FileControllerTest.testOpenTxtFiles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="zenit" />
       <extension name="coverage">
         <pattern>
@@ -121,23 +137,7 @@
       </extension>
       <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
       <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
-      <option name="METHOD_NAME" value="testOpenJavaFiles" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="FileControllerTest.testRenameFiles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="zenit" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="main.java.zenit.filesystem.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="main.java.zenit.filesystem.test" />
-      <option name="MAIN_CLASS_NAME" value="main.java.zenit.filesystem.test.FileControllerTest" />
-      <option name="METHOD_NAME" value="testRenameFiles" />
+      <option name="METHOD_NAME" value="testOpenTxtFiles" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -161,11 +161,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.FileControllerTest.testNameFolders" />
         <item itemvalue="JUnit.FileControllerTest" />
+        <item itemvalue="JUnit.FileControllerTest.testOpenTxtFiles" />
+        <item itemvalue="JUnit.FileControllerTest.testNameFiles" />
+        <item itemvalue="JUnit.FileControllerTest.testNameFolders" />
         <item itemvalue="JUnit.FileControllerTest.testRenameFolders" />
-        <item itemvalue="JUnit.FileControllerTest.testOpenJavaFiles" />
-        <item itemvalue="JUnit.FileControllerTest.testRenameFiles" />
       </list>
     </recent_temporary>
   </component>
@@ -186,26 +186,11 @@
       <updated>1756104348890</updated>
       <workItem from="1756104350643" duration="9996000" />
       <workItem from="1756190295416" duration="3189000" />
+      <workItem from="1756210288920" duration="2812000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
-          <line>70</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/zenit/filesystem/test/FileControllerTest.java</url>
-          <line>169</line>
-          <option name="timeStamp" value="3" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>
